@@ -1,78 +1,84 @@
-<img src="./profile.svg" alt="Seho Lee — Applied AI, Backend Engineering, Systems" width="100%" />
+<img src="./profile.svg" alt="Seho Lee" width="100%" />
+
+인공지능과 소프트웨어를 활용한 현실 문제 해결에 관심이 있습니다.<br/>
+Applied AI · Backend Engineering · AI Systems · Embedded Systems
 
 [Email](mailto:ahelloadobe@gmail.com) · [GitHub](https://github.com/SeHo07?tab=repositories)
 
-## 01 · About me
+## Affiliations
 
-안녕하세요, <strong>이세호 (Seho Lee)</strong>입니다. 인공지능과 소프트웨어 기술을 활용한 현실 문제 해결에 관심이 있습니다. 머신러닝 모델 개발, 백엔드 엔지니어링 및 서비스 인프라 운영 경험을 쌓고 있습니다.
+| Date | Organization | Role |
+| --- | --- | --- |
+| 2026.03 – Present | 동국대학교 컴퓨터·AI학부 | Undergraduate |
+| 2026.03 – 2026.11 | 멋쟁이사자처럼 동국대학교 14기 | Backend |
+| 2026.11 – Present | FarmSystem 4기 | Backend & Infrastructure |
 
-**Interests** · Applied AI / AI Systems / Embedded Systems / Backend Engineering
+## Activities
 
-## 02 · Honors & Awards
+| Date | Activity | Role |
+| --- | --- | --- |
+| 2026.06 | 멋쟁이사자처럼 심바톤 | Backend |
+| 2026.06 | 서울 플레이업 AI 챌린지 | PM |
+| 2026.08 | 멋쟁이사자처럼 중앙해커톤 | Backend |
+| 2026.09 | AI 사회보장 혁신 산학협력 프로젝트 | PL · ML |
+| 2026.09 – 10 | 동국대학교 가을 대동제 사이트 개발 | Backend |
+| 2026.11.15 | 제6회 Uni-DTHON | Backend · Planning |
+| 2026.11.22 | 멋쟁이사자처럼 4호선톤 | Backend |
 
-| Date | Award | Event | Project |
-| :--- | :--- | :--- | :--- |
-| 2026.11.22 | 🏆 **대상** | 멋쟁이사자처럼 4호선톤 | [복작복작](./project-bokjakbokjak.md) |
-| 2026.11.15 | 🥇 **금상 (2위)** | 제6회 Uni-DTHON | [다믿어?](./project-damideo.md) |
-| 2026.09.11 | 🏅 **한국사회보장정보원장 장려상** | AI 사회보장 혁신 산학협력 프로젝트 | [바우처 부정수급 FDS](./project-fds.md) |
+## Awards
 
-## 03 · Projects
+| Date | Project | Event | Award |
+| --- | --- | --- | --- |
+| 2026.09.11 | 바우처 부정수급 FDS | AI 사회보장 혁신 산학협력 프로젝트 | 🏅 **한국사회보장정보원장 장려상** |
+| 2026.11.15 | 다믿어? | 제6회 Uni-DTHON | 🥇 **금상 (2위)** |
+| 2026.11.22 | 복작복작 | 멋쟁이사자처럼 4호선톤 | 🏆 **대상** |
+
+<a name="03--projects"></a>
+
+## Projects
 
 ### Team projects
 
-| Project | Description | Role | Repository |
-| :--- | :--- | :--- | :--- |
-| **[복작복작](./project-bokjakbokjak.md)** | 룸메이트 매칭 및 공동생활 관리 | Backend | [BE ↗](https://github.com/bokjakbokjak-project/BokJakBokJak_BE) · [FE ↗](https://github.com/bokjakbokjak-project/BokJakBokJak_FE) |
-| **[다믿어?](./project-damideo.md)** | AI 답변 검증 교육 게임 | Backend · Planning | [BE ↗](https://github.com/2026-UniD-Hackathon-Team8/UniD_8_BE) · [FE ↗](https://github.com/2026-UniD-Hackathon-Team8/UniD_8_FE) |
-| **[바우처 부정수급 FDS](./project-fds.md)** | 머신러닝 기반 부정수급 탐지 모델 | PL · ML | — |
-| **[동국대 가을 대동제](./project-festival.md)** | 축제 정보 및 참여형 웹서비스 | Backend | [BE ↗](https://github.com/LikeLion-at-DGU/2026_fall_festival_back) |
-| **[FarmSystem](./project-farmsystem.md)** | 공식 홈페이지 유지보수 및 운영 | Backend & Infra | [BE ↗](https://github.com/DguFarmSystem/HomePage-BE) · [Site ↗](https://www.farmsystem.kr) |
-| **[O&O](./project-oando.md)** | MCM 인터랙티브 스토어 · AI 개인화 | Backend | [BE ↗](https://github.com/LikeLion-at-DGU/2026-hackathon-1-O-O-BE) · [FE ↗](https://github.com/LikeLion-at-DGU/2026-hackathon-1-O-O-frontend) |
-| **[Soload](./project-soload.md)** | 혼놀 장소 추천 및 후기 서비스 | Backend | [Repo ↗](https://github.com/LikeLion-at-DGU/2026-simba-5team-Honnol_lab) |
-| **[SeoulPlayer](./project-seoulplayer.md)** | Unity 기반 게임 개발 | PM | [Repo ↗](https://github.com/SeHo07/seoulplayer) |
+| Date | Project | Description | Role | Details | Repository |
+| --- | --- | --- | --- | --- | --- |
+| 2026.06 | Soload | 혼놀 장소 추천 및 후기 | Backend | [View](./project-soload.md) | [Repo](https://github.com/LikeLion-at-DGU/2026-simba-5team-Honnol_lab) |
+| 2026.06 | SeoulPlayer | Unity 기반 게임 개발 | PM | [View](./project-seoulplayer.md) | [Repo](https://github.com/SeHo07/seoulplayer) |
+| 2026.08 | O&O | MCM 인터랙티브 스토어 | Backend | [View](./project-oando.md) | [BE](https://github.com/LikeLion-at-DGU/2026-hackathon-1-O-O-BE) · [FE](https://github.com/LikeLion-at-DGU/2026-hackathon-1-O-O-frontend) |
+| 2026.09 | 바우처 부정수급 FDS | ML 기반 부정수급 탐지 | PL · ML | [View](./project-fds.md) | — |
+| 2026.09 – 10 | 동국대 가을 대동제 | 축제 정보 및 참여형 웹서비스 | Backend | [View](./project-festival.md) | [BE](https://github.com/LikeLion-at-DGU/2026_fall_festival_back) |
+| 2026.11 – Present | FarmSystem | 공식 홈페이지 운영 | Backend & Infra | [View](./project-farmsystem.md) | [BE](https://github.com/DguFarmSystem/HomePage-BE) · [Site](https://www.farmsystem.kr) |
+| 2026.11.15 | 다믿어? | AI 답변 검증 교육 게임 | Backend · Planning | [View](./project-damideo.md) | [BE](https://github.com/2026-UniD-Hackathon-Team8/UniD_8_BE) · [FE](https://github.com/2026-UniD-Hackathon-Team8/UniD_8_FE) |
+| 2026.11.22 | 복작복작 | 룸메이트 매칭 및 공동생활 관리 | Backend | [View](./project-bokjakbokjak.md) | [BE](https://github.com/bokjakbokjak-project/BokJakBokJak_BE) · [FE](https://github.com/bokjakbokjak-project/BokJakBokJak_FE) |
 
-### Personal projects & experiments
+### Personal projects
 
-| Project | Description | Repository |
-| :--- | :--- | :--- |
-| [올팍 귀가 내비](./project-olpark.md) | 공연장 혼잡 예측·출차 시각 분산 배정 | [Repo ↗](https://github.com/SeHo07/olpark-home-navi) |
-| [Eclass Alarm](./project-eclass-alarm.md) | 대학 LMS 마감 알림 자동화 | [Repo ↗](https://github.com/SeHo07/eclass-alarm) |
-| [IPAT 문제풀이실](./project-studyipat.md) | 지식재산능력시험 학습 웹앱 | [Repo ↗](https://github.com/SeHo07/studyipat) |
-| [자취록](./project-jachwirok.md) | SwiftUI 자취생활 관리 iOS 앱 | — |
-| [가짜뉴스 탐지 AI](./project-fake-news.md) | 자연어처리 기반 뉴스 분류 | — |
-| [분리수거 AI](./project-recycling.md) | 이미지 기반 재활용품 분류 | — |
-| [교통신호 최적화](./project-traffic.md) | 교통 효율 개선 | — |
+| Date | Project | Description | Details | Repository |
+| --- | --- | --- | --- | --- |
+| 2023 | 분리수거 AI | 이미지 기반 재활용품 분류 | [View](./project-recycling.md) | — |
+| 2024 | 가짜뉴스 탐지 AI | 자연어처리 기반 뉴스 분류 | [View](./project-fake-news.md) | — |
+| 2025 | 교통신호 최적화 | 적응형 신호등 시뮬레이션 | [View](./project-traffic.md) | — |
+| 2026.11.19 | Eclass Alarm | LMS 마감 알림 자동화 | [View](./project-eclass-alarm.md) | [Repo](https://github.com/SeHo07/eclass-alarm) |
+| 2026.11.21 | IPAT 문제풀이실 | 지식재산능력시험 학습 웹앱 | [View](./project-studyipat.md) | [Repo](https://github.com/SeHo07/studyipat) |
+| 2026.11.24 | 자취록 | SwiftUI 자취생활 관리 앱 | [View](./project-jachwirok.md) | — |
+| 2026.11.30 | 올팍 귀가 내비 | 공연장 귀가 혼잡 분산 | [View](./project-olpark.md) | [Repo](https://github.com/SeHo07/olpark-home-navi) |
 
-## 04 · Tech stack
+## Tech stack
 
-| Area | Technologies |
-| :--- | :--- |
-| **Languages** | <img alt="Python" src="https://img.shields.io/badge/Python-30363D?style=flat-square&logo=python&logoColor=white" /> <img alt="Java" src="https://img.shields.io/badge/Java-30363D?style=flat-square&logo=openjdk&logoColor=white" /> <img alt="C" src="https://img.shields.io/badge/C-30363D?style=flat-square&logo=c&logoColor=white" /> <img alt="C#" src="https://img.shields.io/badge/C%23-30363D?style=flat-square&logo=sharp&logoColor=white" /> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-30363D?style=flat-square&logo=javascript&logoColor=white" /> |
-| **AI / Data** | <img alt="LightGBM" src="https://img.shields.io/badge/LightGBM-30363D?style=flat-square" /> <img alt="Scikit-learn" src="https://img.shields.io/badge/Scikit--learn-30363D?style=flat-square&logo=scikitlearn&logoColor=white" /> <img alt="Optuna" src="https://img.shields.io/badge/Optuna-30363D?style=flat-square" /> <img alt="Pandas" src="https://img.shields.io/badge/Pandas-30363D?style=flat-square&logo=pandas&logoColor=white" /> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-30363D?style=flat-square&logo=numpy&logoColor=white" /> |
-| **Backend** | <img alt="Django" src="https://img.shields.io/badge/Django-30363D?style=flat-square&logo=django&logoColor=white" /> <img alt="Django REST Framework" src="https://img.shields.io/badge/Django%20REST%20Framework-30363D?style=flat-square" /> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-30363D?style=flat-square&logo=springboot&logoColor=white" /> |
-| **Database** | <img alt="MySQL" src="https://img.shields.io/badge/MySQL-30363D?style=flat-square&logo=mysql&logoColor=white" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-30363D?style=flat-square&logo=postgresql&logoColor=white" /> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-30363D?style=flat-square&logo=sqlite&logoColor=white" /> <img alt="Redis" src="https://img.shields.io/badge/Redis-30363D?style=flat-square&logo=redis&logoColor=white" /> |
-| **Infrastructure** | <img alt="AWS" src="https://img.shields.io/badge/AWS-30363D?style=flat-square" /> <img alt="Azure" src="https://img.shields.io/badge/Azure-30363D?style=flat-square" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-30363D?style=flat-square&logo=docker&logoColor=white" /> <img alt="Nginx" src="https://img.shields.io/badge/Nginx-30363D?style=flat-square&logo=nginx&logoColor=white" /> <img alt="Linux" src="https://img.shields.io/badge/Linux-30363D?style=flat-square&logo=linux&logoColor=white" /> <img alt="Railway" src="https://img.shields.io/badge/Railway-30363D?style=flat-square&logo=railway&logoColor=white" /> |
-| **Tools** | <img alt="Git" src="https://img.shields.io/badge/Git-30363D?style=flat-square&logo=git&logoColor=white" /> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-30363D?style=flat-square&logo=githubactions&logoColor=white" /> <img alt="Unity" src="https://img.shields.io/badge/Unity-30363D?style=flat-square&logo=unity&logoColor=white" /> |
+**Languages**<br/>
+<img alt="Python" src="https://img.shields.io/badge/Python-A99AF6?style=flat-square&logo=python&logoColor=222222" /> <img alt="Java" src="https://img.shields.io/badge/Java-A99AF6?style=flat-square&logo=openjdk&logoColor=222222" /> <img alt="C" src="https://img.shields.io/badge/C-A99AF6?style=flat-square&logo=c&logoColor=222222" /> <img alt="C#" src="https://img.shields.io/badge/C%23-A99AF6?style=flat-square&logo=sharp&logoColor=222222" /> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-A99AF6?style=flat-square&logo=javascript&logoColor=222222" />
 
-## 05 · Affiliations
+**AI / Data**<br/>
+<img alt="LightGBM" src="https://img.shields.io/badge/LightGBM-70D9BE?style=flat-square" /> <img alt="Scikit-learn" src="https://img.shields.io/badge/Scikit--learn-70D9BE?style=flat-square&logo=scikitlearn&logoColor=222222" /> <img alt="Optuna" src="https://img.shields.io/badge/Optuna-70D9BE?style=flat-square" /> <img alt="Pandas" src="https://img.shields.io/badge/Pandas-70D9BE?style=flat-square&logo=pandas&logoColor=222222" /> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-70D9BE?style=flat-square&logo=numpy&logoColor=222222" />
 
-| Period | Organization | Role |
-| :--- | :--- | :--- |
-| 2026.03 – Present | 동국대학교 컴퓨터·AI학부 | Undergraduate |
-| 2026.11.09 – Present | FarmSystem 4기 | Backend & Infrastructure |
-| 2026.03.18 – 2026.11.19 | 멋쟁이사자처럼 동국대학교 14기 | Backend · 수료 |
+**Backend**<br/>
+<img alt="Django" src="https://img.shields.io/badge/Django-F3A3B5?style=flat-square&logo=django&logoColor=222222" /> <img alt="Django REST Framework" src="https://img.shields.io/badge/Django%20REST%20Framework-F3A3B5?style=flat-square" /> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-F3A3B5?style=flat-square&logo=springboot&logoColor=222222" />
 
-## 06 · Activities
+**Database**<br/>
+<img alt="MySQL" src="https://img.shields.io/badge/MySQL-8EBEF5?style=flat-square&logo=mysql&logoColor=222222" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-8EBEF5?style=flat-square&logo=postgresql&logoColor=222222" /> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-8EBEF5?style=flat-square&logo=sqlite&logoColor=222222" /> <img alt="Redis" src="https://img.shields.io/badge/Redis-8EBEF5?style=flat-square&logo=redis&logoColor=222222" />
 
-| Period | Activity | Role |
-| :--- | :--- | :--- |
-| 2026.11 | 멋쟁이사자처럼 4호선톤 | Backend |
-| 2026.11 | 제6회 Uni-DTHON | Backend · Planning |
-| 2026.09 – 10 | 동국대학교 가을 대동제 사이트 개발 | Backend |
-| 2026.09 | AI 사회보장 혁신 산학협력 프로젝트 | PL · ML |
-| 2026.08 | 멋쟁이사자처럼 중앙해커톤 | Backend |
-| 2026.06 | 서울 플레이업 AI 챌린지 | PM |
-| 2026.06 | 멋쟁이사자처럼 심바톤 | Backend |
+**Infrastructure**<br/>
+<img alt="AWS" src="https://img.shields.io/badge/AWS-F7BE78?style=flat-square" /> <img alt="Azure" src="https://img.shields.io/badge/Azure-F7BE78?style=flat-square" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-F7BE78?style=flat-square&logo=docker&logoColor=222222" /> <img alt="Nginx" src="https://img.shields.io/badge/Nginx-F7BE78?style=flat-square&logo=nginx&logoColor=222222" /> <img alt="Linux" src="https://img.shields.io/badge/Linux-F7BE78?style=flat-square&logo=linux&logoColor=222222" /> <img alt="Railway" src="https://img.shields.io/badge/Railway-F7BE78?style=flat-square&logo=railway&logoColor=222222" />
 
----
-<sub>Always learning, building, and iterating.</sub>
+**Tools**<br/>
+<img alt="Git" src="https://img.shields.io/badge/Git-B9A6EE?style=flat-square&logo=git&logoColor=222222" /> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-B9A6EE?style=flat-square&logo=githubactions&logoColor=222222" /> <img alt="Unity" src="https://img.shields.io/badge/Unity-B9A6EE?style=flat-square&logo=unity&logoColor=222222" />
+
