@@ -1,0 +1,19 @@
+[← Back to profile](https://github.com/SeHo07#03--projects)
+
+# IPAT 문제풀이실
+
+2026.11
+
+**Web**
+
+## Overview
+
+지식재산능력시험 대비 개인 학습용 웹앱.
+
+## Project details
+
+14개 출제 목차, 92문항, 해설, 오답 노트, 진도 저장. HTML, JavaScript, localStorage.
+
+## Links
+
+[Repository](https://github.com/SeHo07/studyipat)
