@@ -1,7 +1,8 @@
 <img src="https://raw.githubusercontent.com/SeHo07/SeHo07/cc617b5e4c3a7b5c1655f2d257d3def8e67065ed/profile.svg" alt="Seho Lee" width="100%" />
 
-인공지능과 소프트웨어를 활용한 현실 문제 해결에 관심이 있습니다.<br/>
-Applied AI · Backend Engineering · AI Systems · Embedded Systems
+안녕하세요, <strong>이세호 (Seho Lee)</strong>입니다. 인공지능과 소프트웨어 기술을 활용한 현실 문제 해결에 관심이 있습니다. 머신러닝 모델 개발부터 백엔드 엔지니어링, 서비스 인프라 구축 및 운영까지 경험하며 성장하고 있습니다.
+
+**Current interests** · Applied AI / AI Systems / Embedded Systems / Backend Engineering
 
 Email: `ahelloadobe@gmail.com`
 
