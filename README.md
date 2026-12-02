@@ -1,4 +1,4 @@
-<img src="./profile.svg" alt="Seho Lee" width="100%" />
+<img src="https://raw.githubusercontent.com/SeHo07/SeHo07/cc617b5e4c3a7b5c1655f2d257d3def8e67065ed/profile.svg" alt="Seho Lee" width="100%" />
 
 인공지능과 소프트웨어를 활용한 현실 문제 해결에 관심이 있습니다.<br/>
 Applied AI · Backend Engineering · AI Systems · Embedded Systems
@@ -10,8 +10,8 @@ Applied AI · Backend Engineering · AI Systems · Embedded Systems
 | Date | Organization | Role |
 | --- | --- | --- |
 | 2026.03 – Present | 동국대학교 컴퓨터·AI학부 | Undergraduate |
-| 2026.03 – 2026.11 | 멋쟁이사자처럼 동국대학교 14기 | Backend |
-| 2026.11 – Present | FarmSystem 4기 | Backend & Infrastructure |
+| 2026.03.18 – 2026.11.19 | 멋쟁이사자처럼 동국대학교 14기 | Backend |
+| 2026.11.09 – Present | FarmSystem 4기 | Backend & Infrastructure |
 
 ## Activities
 
