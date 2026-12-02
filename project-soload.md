@@ -1,4 +1,4 @@
-[← Back to profile](https://github.com/SeHo07#03--projects)
+[← Back to profile](https://github.com/SeHo07)
 
 # Soload — 솔로드
 
@@ -8,7 +8,7 @@
 
 ## Overview
 
-혼놀 레벨에 맞는 장소를 추천하고 후기를 공유하는 20대 혼놀 서비스.
+혼자 여가를 즐기려는 20대를 위한 혼놀 레벨 기반 장소 추천 서비스.
 
 ## Project details
 
@@ -17,3 +17,7 @@
 ## Links
 
 [Repository](https://github.com/LikeLion-at-DGU/2026-simba-5team-Honnol_lab)
+
+---
+[← All projects](https://github.com/SeHo07#03--projects)
+

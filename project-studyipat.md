@@ -1,4 +1,4 @@
-[← Back to profile](https://github.com/SeHo07#03--projects)
+[← Back to profile](https://github.com/SeHo07)
 
 # IPAT 문제풀이실
 
@@ -8,7 +8,7 @@
 
 ## Overview
 
-지식재산능력시험 대비 개인 학습용 웹앱.
+IPAT 자격시험 대비 개인 학습용 웹앱.
 
 ## Project details
 
@@ -17,3 +17,7 @@
 ## Links
 
 [Repository](https://github.com/SeHo07/studyipat)
+
+---
+[← All projects](https://github.com/SeHo07#03--projects)
+

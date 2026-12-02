@@ -1,4 +1,4 @@
-[← Back to profile](https://github.com/SeHo07#03--projects)
+[← Back to profile](https://github.com/SeHo07)
 
 # 가짜뉴스 탐지 AI
 
@@ -12,4 +12,8 @@ Applied ML
 
 ## Project details
 
-TF-IDF 초기 정확도 76%에서 n-gram 확장, SMOTE, GridSearchCV 적용 후 정확도 91%, F1 0.90. SHAP 설명가능성 확보.
+TF-IDF 기반 초기 76% 정확도에서 n-gram 확장, SMOTE와 GridSearchCV를 적용해 정확도 91%, F1 0.90을 기록. SHAP으로 설명가능성 확보.
+
+---
+[← All projects](https://github.com/SeHo07#03--projects)
+

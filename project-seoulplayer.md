@@ -1,14 +1,14 @@
-[← Back to profile](https://github.com/SeHo07#03--projects)
+[← Back to profile](https://github.com/SeHo07)
 
 # SeoulPlayer
 
 2026.06 · 서울 플레이업 AI 챌린지
 
-**PM**
+**PM · Unity / C#**
 
 ## Overview
 
-Unity 기반 팀 게임 개발.
+Unity 기반 팀 게임 개발 프로젝트.
 
 ## Project details
 
@@ -17,3 +17,7 @@ Unity 기반 팀 게임 개발.
 ## Links
 
 [Repository](https://github.com/SeHo07/seoulplayer)
+
+---
+[← All projects](https://github.com/SeHo07#03--projects)
+
