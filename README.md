@@ -1,9 +1,9 @@
 <img src="https://raw.githubusercontent.com/SeHo07/SeHo07/cc617b5e4c3a7b5c1655f2d257d3def8e67065ed/profile.svg" alt="Seho Lee" width="100%" />
 
-동국대학교 컴퓨터·AI학부에서 공부하고 있습니다. 백엔드 개발과 머신러닝을 중심으로 설계부터 배포·운영까지 경험하고 있습니다.<br/>
-**Interests** · Applied AI · AI Systems · Embedded Systems
+인공지능과 소프트웨어를 활용한 현실 문제 해결에 관심이 있습니다.<br/>
+Applied AI · Backend Engineering · AI Systems · Embedded Systems
 
-[Email](mailto:ahelloadobe@gmail.com) · [GitHub](https://github.com/SeHo07?tab=repositories)
+Email: `ahelloadobe@gmail.com`
 
 ## Affiliations
 
