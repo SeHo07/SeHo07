@@ -1,37 +1,31 @@
 <img src="https://raw.githubusercontent.com/SeHo07/SeHo07/cc617b5e4c3a7b5c1655f2d257d3def8e67065ed/profile.svg" alt="Seho Lee" width="100%" />
 
-인공지능과 소프트웨어를 활용한 현실 문제 해결에 관심이 있습니다.<br/>
-Applied AI · Backend Engineering · AI Systems · Embedded Systems
+동국대학교 컴퓨터·AI학부에서 공부하고 있습니다. 백엔드 개발과 머신러닝을 중심으로 설계부터 배포·운영까지 경험하고 있습니다.<br/>
+**Interests** · Applied AI · AI Systems · Embedded Systems
 
 [Email](mailto:ahelloadobe@gmail.com) · [GitHub](https://github.com/SeHo07?tab=repositories)
 
 ## Affiliations
 
-| Date | Organization | Role |
-| --- | --- | --- |
-| 2026.03 – Present | 동국대학교 컴퓨터·AI학부 | Undergraduate |
-| 2026.03.18 – 2026.11.19 | 멋쟁이사자처럼 동국대학교 14기 | Backend |
-| 2026.11.09 – Present | FarmSystem 4기 | Backend & Infrastructure |
+- 동국대학교 컴퓨터·AI학부 · Undergraduate `2026.03 – Present`
+- 멋쟁이사자처럼 동국대학교 14기 · Backend `2026.03.18 – 2026.11.19`
+- FarmSystem 4기 · Backend & Infrastructure `2026.11.09 – Present`
 
 ## Activities
 
-| Date | Activity | Role |
-| --- | --- | --- |
-| 2026.06 | 멋쟁이사자처럼 심바톤 | Backend |
-| 2026.06 | 서울 플레이업 AI 챌린지 | PM |
-| 2026.08 | 멋쟁이사자처럼 중앙해커톤 | Backend |
-| 2026.09 | AI 사회보장 혁신 산학협력 프로젝트 | PL · ML |
-| 2026.09 – 10 | 동국대학교 가을 대동제 사이트 개발 | Backend |
-| 2026.11.15 | 제6회 Uni-DTHON | Backend · Planning |
-| 2026.11.22 | 멋쟁이사자처럼 4호선톤 | Backend |
+- 멋쟁이사자처럼 심바톤 · Backend `2026.06`
+- 서울 플레이업 AI 챌린지 · PM `2026.06`
+- 멋쟁이사자처럼 중앙해커톤 · Backend `2026.08`
+- AI 사회보장 혁신 산학협력 프로젝트 · PL / ML `2026.09`
+- 동국대학교 가을 대동제 사이트 개발 · Backend `2026.09 – 10`
+- 제6회 Uni-DTHON · Backend / Planning `2026.11.15`
+- 멋쟁이사자처럼 4호선톤 · Backend `2026.11.22`
 
 ## Awards
 
-| Date | Award | Project | Event |
-| --- | --- | --- | --- |
-| 2026.09.11 | 🏅 **장려상**<br/><sub>한국사회보장정보원장</sub> | 바우처 부정수급 FDS | AI 사회보장 혁신 산학협력 프로젝트 |
-| 2026.11.15 | 🥇 **금상 (2위)** | 다믿어? | 제6회 Uni-DTHON |
-| 2026.11.22 | 🏆 **대상** | 복작복작 | 멋쟁이사자처럼 4호선톤 |
+- 🏅 **한국사회보장정보원장 장려상** — AI 사회보장 혁신 산학협력 프로젝트 (바우처 부정수급 FDS) `2026.09.11`
+- 🥇 **금상 (2위)** — 제6회 Uni-DTHON (다믿어?) `2026.11.15`
+- 🏆 **대상** — 멋쟁이사자처럼 4호선톤 (복작복작) `2026.11.22`
 
 <a name="03--projects"></a>
 
