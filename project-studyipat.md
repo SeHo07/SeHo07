@@ -19,5 +19,5 @@ IPAT 자격시험 대비 개인 학습용 웹앱.
 [Repository](https://github.com/SeHo07/studyipat)
 
 ---
-[← All projects](https://github.com/SeHo07#03--projects)
+[← All projects](./activities.md#projects)
 

@@ -19,5 +19,5 @@ AI가 제시하는 두 답변 중 지어낸 답을 구별하며 검증 능력을
 [Backend](https://github.com/2026-UniD-Hackathon-Team8/UniD_8_BE) · [Frontend](https://github.com/2026-UniD-Hackathon-Team8/UniD_8_FE)
 
 ---
-[← All projects](https://github.com/SeHo07#03--projects)
+[← All projects](./activities.md#projects)
 

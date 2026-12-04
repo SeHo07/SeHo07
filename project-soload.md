@@ -19,5 +19,5 @@
 [Repository](https://github.com/LikeLion-at-DGU/2026-simba-5team-Honnol_lab)
 
 ---
-[← All projects](https://github.com/SeHo07#03--projects)
+[← All projects](./activities.md#projects)
 

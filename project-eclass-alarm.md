@@ -19,5 +19,5 @@
 [Repository](https://github.com/SeHo07/eclass-alarm)
 
 ---
-[← All projects](https://github.com/SeHo07#03--projects)
+[← All projects](./activities.md#projects)
 

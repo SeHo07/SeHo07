@@ -15,5 +15,5 @@ Applied ML
 TF-IDF 기반 초기 76% 정확도에서 n-gram 확장, SMOTE와 GridSearchCV를 적용해 정확도 91%, F1 0.90을 기록. SHAP으로 설명가능성 확보.
 
 ---
-[← All projects](https://github.com/SeHo07#03--projects)
+[← All projects](./activities.md#projects)
 
