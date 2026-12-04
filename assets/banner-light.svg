@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="이세호 Seho Lee — Backend Engineer · Applied AI">
+<title>이세호 (Seho Lee) — Backend Engineer · Applied AI</title>
+<rect x="1" y="1" width="1198" height="308" rx="18" fill="#faf9f6" stroke="#e4e0d8" stroke-width="2"/>
+<g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',system-ui,-apple-system,'Segoe UI',sans-serif">
+<rect x="60" y="56" width="36" height="5" rx="2.5" fill="#b65c37"/>
+<text x="60" y="96" font-size="18" font-weight="600" letter-spacing="3" fill="#66655f">DONGGUK UNIV · COMPUTER &amp; AI</text>
+<text x="56" y="174" font-size="78" font-weight="800" letter-spacing="-2.5" fill="#1b1b1a">Seho Lee<tspan dx="20" font-size="32" font-weight="600" letter-spacing="0" fill="#66655f">이세호</tspan></text>
+<text x="60" y="224" font-size="27" font-weight="600" fill="#1b1b1a">Backend Engineer <tspan fill="#b65c37">·</tspan> Applied AI</text>
+<text x="60" y="264" font-size="19" fill="#66655f">Django · Spring Boot · LightGBM · Docker · AWS</text>
+<line x1="700" y1="56" x2="700" y2="262" stroke="#e4e0d8" stroke-width="2"/>
+<text x="740" y="74" font-size="17" font-weight="700" letter-spacing="3" fill="#b65c37">2026 HIGHLIGHTS</text>
+<rect x="740" y="97" width="60" height="34" rx="17" fill="#b65c37" fill-opacity=".12"/>
+<text x="770.0" y="120" text-anchor="middle" font-size="18" font-weight="700" fill="#b65c37">대상</text>
+<text x="816" y="121" font-size="24" font-weight="700" fill="#1b1b1a">복작복작</text>
+<text x="816" y="147" font-size="18" fill="#66655f">멋쟁이사자처럼 4호선톤 · Backend</text>
+<rect x="740" y="165" width="60" height="34" rx="17" fill="#b65c37" fill-opacity=".12"/>
+<text x="770.0" y="188" text-anchor="middle" font-size="18" font-weight="700" fill="#b65c37">금상</text>
+<text x="816" y="189" font-size="24" font-weight="700" fill="#1b1b1a">다믿어?</text>
+<text x="816" y="215" font-size="18" fill="#66655f">제6회 Uni-DTHON · Backend · 기획</text>
+<rect x="740" y="233" width="80" height="34" rx="17" fill="#b65c37" fill-opacity=".12"/>
+<text x="780.0" y="256" text-anchor="middle" font-size="18" font-weight="700" fill="#b65c37">장려상</text>
+<text x="836" y="257" font-size="24" font-weight="700" fill="#1b1b1a">바우처 부정수급 FDS</text>
+<text x="836" y="283" font-size="18" fill="#66655f">한국사회보장정보원장상 · PL · ML</text>
+</g></svg>
