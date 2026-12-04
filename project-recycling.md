@@ -15,5 +15,5 @@ Applied ML
 캔 98%, 플라스틱 90%의 분류 성능 기록.
 
 ---
-[← All projects](https://github.com/SeHo07#03--projects)
+[← All projects](./activities.md#projects)
 

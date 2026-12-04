@@ -19,5 +19,5 @@ Spring Boot, MySQL, Railway 기반 서비스 운영 및 유지보수.
 [공식 홈페이지](https://www.farmsystem.kr)
 
 ---
-[← All projects](https://github.com/SeHo07#03--projects)
+[← All projects](./activities.md#projects)
 

@@ -15,5 +15,5 @@
 생활용품 재고 및 소비기한, 할 일, 생활비 기록, 위젯 및 알림. SwiftUI, SwiftData. 실기기 빌드는 미검증.
 
 ---
-[← All projects](https://github.com/SeHo07#03--projects)
+[← All projects](./activities.md#projects)
 

@@ -19,5 +19,5 @@
 [팀 GitHub](https://github.com/bokjakbokjak-project)
 
 ---
-[← All projects](https://github.com/SeHo07#03--projects)
+[← All projects](./activities.md#projects)
 

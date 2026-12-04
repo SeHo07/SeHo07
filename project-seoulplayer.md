@@ -19,5 +19,5 @@ Unity 기반 팀 게임 개발 프로젝트.
 [Repository](https://github.com/SeHo07/seoulplayer)
 
 ---
-[← All projects](https://github.com/SeHo07#03--projects)
+[← All projects](./activities.md#projects)
 

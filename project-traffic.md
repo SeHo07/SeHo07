@@ -15,5 +15,5 @@ Optimization
 교통신호 지표 개선을 목표로 모델링과 비교 평가 수행.
 
 ---
-[← All projects](https://github.com/SeHo07#03--projects)
+[← All projects](./activities.md#projects)
 

@@ -19,5 +19,5 @@
 [Repository](https://github.com/SeHo07/olpark-home-navi) · [Demo](https://seho07.github.io/olpark-home-navi/)
 
 ---
-[← All projects](https://github.com/SeHo07#03--projects)
+[← All projects](./activities.md#projects)
 

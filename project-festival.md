@@ -33,5 +33,5 @@ IP 기반 방문자 지표는 실제 고유 인원과 다를 수 있으며, 요�
 [Backend repository](https://github.com/LikeLion-at-DGU/2026_fall_festival_back)
 
 ---
-[← All projects](https://github.com/SeHo07#03--projects)
+[← All projects](./activities.md#projects)
 
