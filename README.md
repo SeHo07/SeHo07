@@ -25,23 +25,4 @@ AI가 지어낸 답을 가려내며 검증 능력을 기르는 2지선다 학습
 ### 📂 [View more →](./activities.md)
 <sub>전체 활동 7건 · 수상 3건 · 프로젝트 15개와 각 상세 페이지</sub>
 
-## Tech stack
-
-**Languages**<br/>
-<img alt="Python" src="https://img.shields.io/badge/Python-30363d?style=flat-square&logo=python&logoColor=white" /> <img alt="Java" src="https://img.shields.io/badge/Java-30363d?style=flat-square&logo=openjdk&logoColor=white" /> <img alt="C" src="https://img.shields.io/badge/C-30363d?style=flat-square&logo=c&logoColor=white" /> <img alt="C#" src="https://img.shields.io/badge/C%23-30363d?style=flat-square&logo=sharp&logoColor=white" /> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-30363d?style=flat-square&logo=javascript&logoColor=white" />
-
-**AI / Data**<br/>
-<img alt="LightGBM" src="https://img.shields.io/badge/LightGBM-30363d?style=flat-square" /> <img alt="Scikit-learn" src="https://img.shields.io/badge/Scikit--learn-30363d?style=flat-square&logo=scikitlearn&logoColor=white" /> <img alt="Optuna" src="https://img.shields.io/badge/Optuna-30363d?style=flat-square" /> <img alt="Pandas" src="https://img.shields.io/badge/Pandas-30363d?style=flat-square&logo=pandas&logoColor=white" /> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-30363d?style=flat-square&logo=numpy&logoColor=white" />
-
-**Backend**<br/>
-<img alt="Django" src="https://img.shields.io/badge/Django-30363d?style=flat-square&logo=django&logoColor=white" /> <img alt="Django REST Framework" src="https://img.shields.io/badge/Django%20REST%20Framework-30363d?style=flat-square" /> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-30363d?style=flat-square&logo=springboot&logoColor=white" />
-
-**Database**<br/>
-<img alt="MySQL" src="https://img.shields.io/badge/MySQL-30363d?style=flat-square&logo=mysql&logoColor=white" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-30363d?style=flat-square&logo=postgresql&logoColor=white" /> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-30363d?style=flat-square&logo=sqlite&logoColor=white" /> <img alt="Redis" src="https://img.shields.io/badge/Redis-30363d?style=flat-square&logo=redis&logoColor=white" />
-
-**Infrastructure**<br/>
-<img alt="AWS" src="https://img.shields.io/badge/AWS-30363d?style=flat-square" /> <img alt="Azure" src="https://img.shields.io/badge/Azure-30363d?style=flat-square" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-30363d?style=flat-square&logo=docker&logoColor=white" /> <img alt="Nginx" src="https://img.shields.io/badge/Nginx-30363d?style=flat-square&logo=nginx&logoColor=white" /> <img alt="Linux" src="https://img.shields.io/badge/Linux-30363d?style=flat-square&logo=linux&logoColor=white" /> <img alt="Railway" src="https://img.shields.io/badge/Railway-30363d?style=flat-square&logo=railway&logoColor=white" />
-
-**Tools**<br/>
-<img alt="Git" src="https://img.shields.io/badge/Git-30363d?style=flat-square&logo=git&logoColor=white" /> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-30363d?style=flat-square&logo=githubactions&logoColor=white" /> <img alt="Unity" src="https://img.shields.io/badge/Unity-30363d?style=flat-square&logo=unity&logoColor=white" />
 
