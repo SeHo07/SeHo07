@@ -31,6 +31,22 @@
 - **계산하기** — 바우처별 전환 비율(0·10·15·20%)마다 금액과 줄어드는 돌봄 시간을 계산하고, 꼭 필요한 돌봄 시간을 지키지 못하는 조합은 추천하지 않음
 - **설명하기** — 세 가지 안을 쉬운 말로 비교하고 이용계획서 초안 작성 (27칸 중 24칸 자동, 이름·생년월일·등록번호는 일부러 받지 않음)
 
+## Screenshots
+
+실제 배포 사이트(planable-fe.vercel.app) 시연 녹화에서 캡처했습니다.
+
+| 바우처 선택 | 전환 비율 | 욕구 입력 |
+|:---:|:---:|:---:|
+| <img src="./assets/gwidami/screen-1.jpg" width="240" /> | <img src="./assets/gwidami/screen-2.jpg" width="240" /> | <img src="./assets/gwidami/screen-3.jpg" width="240" /> |
+| **계획 비교** | **6개월 시뮬레이션** | **이용계획서 초안** |
+| <img src="./assets/gwidami/screen-4.jpg" width="240" /> | <img src="./assets/gwidami/screen-5.jpg" width="240" /> | <img src="./assets/gwidami/screen-6.jpg" width="240" /> |
+
+## Recommendation engine
+
+<img src="./assets/gwidami/engine.png" width="560" alt="추천 엔진 2.1: 목표 달성률, 가중 효용 점수, 현금 흐름 검증, 최적 조합 선정" />
+
+목표 달성률 → 가중 효용 점수(한계효용 체감 + 미달 감점) → 현금 흐름 검증 → 최적 조합 선정. 점수가 비슷한 조합 중에서는 돌봄 손실 → 비용 → 이동 부담 → 점수 순으로 고릅니다. 최대 14개 후보의 모든 조합(최대 2¹⁴ = 16,384가지)을 비교하며, 현금 흐름 검증은 엔진 2.1 모의실험 경로 기준입니다.
+
 ## My role — Backend
 
 - Java 21 · Spring Boot 4.1 · MySQL · Flyway(V1–V11)로 급여표·단가·기관·낱말 사전 기준 데이터 관리
@@ -56,7 +72,7 @@
 
 ## Links
 
-[Frontend](https://github.com/farmmingthon-30team/planableFE) · [Site](https://planable-fe.vercel.app) · Backend repository는 비공개
+[Backend](https://github.com/farmmingthon-30team/planable-BE) · [Frontend](https://github.com/farmmingthon-30team/planableFE) · [Site](https://planable-fe.vercel.app)
 
 ---
 [← All projects](./activities.md#projects)

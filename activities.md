@@ -48,7 +48,7 @@
 | 2026.11 – Present | 🌱 FarmSystem | 공식 홈페이지 운영 | Backend & Infra | [View](./project-farmsystem.md) | [BE](https://github.com/DguFarmSystem/HomePage-BE) · [Site](https://www.farmsystem.kr) |
 | 2026.11.15 | 🧠 다믿어? | AI 답변 검증 교육 게임 | Backend · Planning | [View](./project-damideo.md) | [BE](https://github.com/2026-UniD-Hackathon-Team8/UniD_8_BE) · [FE](https://github.com/2026-UniD-Hackathon-Team8/UniD_8_FE) |
 | 2026.11.22 | 🏠 복작복작 | 룸메이트 매칭 및 공동생활 관리 | Backend | [View](./project-bokjakbokjak.md) | [BE](https://github.com/bokjakbokjak-project/BokJakBokJak_BE) · [FE](https://github.com/bokjakbokjak-project/BokJakBokJak_FE) |
-| 2026.12.18 – 19 | 🤝 모두의 귀담이 | 장애인 개인예산 이용계획 도우미 | Backend · 발표 | [View](./project-gwidami.md) | [FE](https://github.com/farmmingthon-30team/planableFE) · [Site](https://planable-fe.vercel.app) |
+| 2026.12.18 – 19 | 🤝 모두의 귀담이 | 장애인 개인예산 이용계획 도우미 | Backend · 발표 | [View](./project-gwidami.md) | [BE](https://github.com/farmmingthon-30team/planable-BE) · [FE](https://github.com/farmmingthon-30team/planableFE) · [Site](https://planable-fe.vercel.app) |
 
 ### Personal projects
 
