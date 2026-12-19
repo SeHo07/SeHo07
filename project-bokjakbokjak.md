@@ -2,11 +2,13 @@
 
 # 복작복작
 
-2026.11 · 멋쟁이사자처럼 4호선톤 · Team 16 본가가고싶다 · Backend
+2026.11 · 멋쟁이사자처럼 4호선톤
 
 **🏆 대상 (2026.11.22)**
 
 ## Overview
+
+룸메이트를 찾는 과정과 함께 생활하는 과정 모두에서 생기는 불편을 해결하는 공동생활 관리 서비스.
 
 생활습관의 언어를 통일하고, 서로의 조율 가능성으로 매칭해 입주 전 오해와 갈등을 줄이는 대학생 룸메이트 매칭 서비스. 같은 학교·성별·기숙사 학생 중 **내 습관과 상대가 허용하는 범위**가 잘 맞는 사람을 추천하고, 대화 단계에서 서로 다른 습관을 규칙으로 미리 정하게 돕습니다.
 
@@ -15,6 +17,10 @@
 | 룸메이트 찾기 | 생활습관을 모른 채 룸메이트를 정함 | 상황형 설문으로 "내 습관"과 "허용 범위"를 함께 비교해 매칭률 순으로 추천 |
 | 첫 대화 | 습관 차이를 먼저 꺼내기 어려움 | 습관이 다른 주제를 AI가 대화 안건으로 만들어 하나씩 정함 |
 | 함께 살기 | 살아 보고 나서야 갈등이 드러남 | 최종 매칭 전에 규칙을 정하고, 두 사람이 모두 확정해야 매칭 완료 |
+
+## Project details
+
+룸메이트 매칭, 기존 룸메이트 초대, 공동생활 대시보드, 생활용품 재고, 청소·일정·정산 관리.
 
 ## My role — Backend
 
@@ -44,7 +50,8 @@ Java 21 · Spring Boot 4.1 · PostgreSQL · Flyway · Redis · Azure OpenAI · D
 
 ## Links
 
-[Service](https://bok-jak-bok-jak-fe.vercel.app) · [Backend](https://github.com/bokjakbokjak-project/BokJakBokJak_BE) · [Frontend](https://github.com/bokjakbokjak-project/BokJakBokJak_FE)
+[팀 GitHub](https://github.com/bokjakbokjak-project) · [Service](https://bok-jak-bok-jak-fe.vercel.app) · [Backend](https://github.com/bokjakbokjak-project/BokJakBokJak_BE) · [Frontend](https://github.com/bokjakbokjak-project/BokJakBokJak_FE)
 
 ---
 [← All projects](./activities.md#projects)
+

@@ -2,17 +2,23 @@
 
 # Soload — 솔로드
 
-2026.06 · 멋쟁이사자처럼 심바톤 · 동국대 14기 5팀 Honnol_lab · Backend
+2026.06 · 멋쟁이사자처럼 심바톤
 
-**Django MTV · 모델·장소·후기 백엔드**
+**Backend**
 
 ## Overview
+
+혼자 여가를 즐기려는 20대를 위한 혼놀 레벨 기반 장소 추천 서비스.
 
 "혼자 가도 눈치 안 보이는 장소"를 찾는 20대를 위한 혼놀 장소 추천 서비스. 나의 **혼놀 레벨**에 맞는 장소를 추천하고, 후기로 함께 성장합니다.
 
 - 회원가입 후 **혼놀 테스트**로 레벨 부여(병아리 캐릭터가 Lv.1부터 성장)
 - 혼자 방문에 특화된 장소 정보: 눈치지수, 1인석·키오스크·콘센트·와이파이, 추천 방문 시간대
 - **같은 레벨 사람의 후기만** 모아 보기
+
+## Project details
+
+혼놀 성향 테스트, 장소 추천, 후기, 미션 기반 성장 경험. Python, Django, SQLite, Kakao Maps API.
 
 ## My role — Backend
 
@@ -33,3 +39,4 @@ Python 3.12 · Django 6.0 · SQLite · Kakao Maps API · HTML/CSS/JavaScript(템
 
 ---
 [← All projects](./activities.md#projects)
+

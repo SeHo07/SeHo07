@@ -2,11 +2,13 @@
 
 # O&O — MCM Interactive Store
 
-2026.08 · 멋쟁이사자처럼 중앙해커톤 · 1조 오레오(O&O) · Backend
+2026.08 · 멋쟁이사자처럼 중앙해커톤
 
-**Django REST Framework · 배포·운영 담당**
+**Backend**
 
 ## Overview
+
+MCM 팝업스토어 방문 행동을 디지털 경험과 연결하는 인터랙티브 리테일 서비스.
 
 MCM 팝업스토어 방문객의 오프라인 행동을 모바일 경험과 연결하는 인터랙티브 리테일 서비스. **입장 → 관람 → 대화 → 분석 → 화보 → 브랜드 지표**가 하나의 데이터 루프로 이어집니다.
 
@@ -18,6 +20,10 @@ MCM 팝업스토어 방문객의 오프라인 행동을 모바일 경험과 연�
 | 분석 | 방문 종료 시 행동을 8개 취향 축으로 점수화해 개인 리포트 생성(비동기) |
 | 화보 | 선택 상품·인물 사진·편집 레퍼런스를 결합한 AI 화보 생성(비동기, 상태 폴링) |
 | 지표 | 같은 이벤트로 브랜드 관리자용 퍼널·상품 관심 지표 집계 |
+
+## Project details
+
+익명 방문 세션, 행동 이벤트 수집, AI 상담, 취향 리포트, AI 화보 생성, 브랜드 관리자 분석. Django REST Framework, PostgreSQL, Redis, OpenAI API.
 
 ## My role — Backend
 
@@ -45,3 +51,4 @@ Python · Django 5.1 · DRF 3.15 · PostgreSQL · Redis · OpenAI API(챗봇·�
 
 ---
 [← All projects](./activities.md#projects)
+

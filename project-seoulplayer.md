@@ -1,14 +1,20 @@
 [← Back to profile](https://github.com/SeHo07)
 
-# SeoulPlayer — 서울플레이어
+# SeoulPlayer
 
-2026.06 · 서울 플레이업 AI 챌린지 · PM
+2026.06 · 서울 플레이업 AI 챌린지
 
-**Unity · C# · AI 협업 게임 개발**
+**PM · Unity / C#**
 
 ## Overview
 
+Unity 기반 팀 게임 개발 프로젝트.
+
 서울 명소를 배경으로 한 미니게임 모음을 AI와 협업해 만드는 Unity 프로젝트. 명소 11곳을 게임별 폴더로 나눠 여러 사람이 동시에 개발할 수 있게 구성했습니다.
+
+## Project details
+
+프로젝트 관리 및 게임 기능 개발 협업. Unity, C#.
 
 ## What I built
 
@@ -36,3 +42,4 @@ Unity(URP) · C# · Unity Input System · TextMeshPro · Git LFS
 
 ---
 [← All projects](./activities.md#projects)
+
